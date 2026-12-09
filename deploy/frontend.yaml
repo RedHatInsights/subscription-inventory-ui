@@ -34,6 +34,55 @@ objects:
               title: Subscriptions Inventory
               href: /subscriptions/inventory
           position: 100
+      serviceTiles:
+        - id: downloads-rhel
+          isExternal: true
+          section: downloads
+          group: product-downloads
+          title: Red Hat Enterprise Linux
+          href: https://access.redhat.com/downloads/content/rhel
+          description: Installation media, images, and architecture choices
+          icon: RhelIcon
+        - id: downloads-openshift
+          isExternal: true
+          section: downloads
+          group: product-downloads
+          title: Red Hat OpenShift
+          href: https://access.redhat.com/downloads/content/290
+          description: Clients and tools for your OpenShift environment
+          icon: OpenshiftIcon
+        - id: downloads-ansible
+          isExternal: true
+          section: downloads
+          group: product-downloads
+          title: Red Hat Ansible Automation Platform
+          href: https://access.redhat.com/downloads/content/480
+          description: Installation bundles and automation software
+          icon: AnsibleIcon
+        - id: downloads-application-services
+          isExternal: true
+          section: downloads
+          group: product-downloads
+          title: Application Services
+          href: https://access.redhat.com/downloads/content/application-services
+          description: Application runtimes, releases, and updates
+          icon: AppServicesIcon
+        - id: downloads-satellite
+          isExternal: true
+          section: downloads
+          group: product-downloads
+          title: Red Hat Satellite
+          href: https://access.redhat.com/downloads/content/250
+          description: Satellite installation and management software
+          icon: SatelliteIcon
+        - id: downloads-all
+          isExternal: true
+          section: downloads
+          group: product-downloads
+          title: Browse all Downloads
+          href: https://access.redhat.com/downloads
+          description: All Red Hat Downloads
+          icon: SubscriptionsIcon
       module:
         manifestLocation: '/apps/subscription-inventory/fed-mods.json'
         modules:
