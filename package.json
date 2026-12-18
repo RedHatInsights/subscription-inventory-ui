@@ -73,7 +73,7 @@
     "testEnvironment": "jsdom",
     "testRunner": "jest-jasmine2",
     "transformIgnorePatterns": [
-      "/node_modules/(?!(@patternfly|uuid))"
+      "/node_modules/(?!(@patternfly|uuid|@faker-js))"
     ]
   },
   "engines": {
